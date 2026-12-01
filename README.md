@@ -30,6 +30,8 @@ Then open http://localhost:8501
 
 ![App screenshot](Screenshot.png)
 
+docker run -p 8501:8501 YOURUSERNAME/movie-recommender
+
 
 ##  Features
 ### 🎞 Similar Movies
