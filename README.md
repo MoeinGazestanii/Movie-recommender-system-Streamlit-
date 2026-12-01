@@ -19,6 +19,17 @@ This project is an interactive Movie Recommender System built with Streamlit, co
 
 #### The app allows users to explore movies, get recommendations, and interact with different recommendation strategies.
 
+## Run with Docker
+
+```
+docker build -t movie-recommender .
+docker run -p 8501:8501 movie-recommender
+```
+
+Then open http://localhost:8501
+
+![App screenshot](screenshot.png)
+
 
 ##  Features
 ### 🎞 Similar Movies
