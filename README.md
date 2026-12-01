@@ -28,7 +28,7 @@ docker run -p 8501:8501 movie-recommender
 
 Then open http://localhost:8501
 
-![App screenshot](screenshot.png)
+![App screenshot](Screenshot.png)
 
 
 ##  Features
